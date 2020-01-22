@@ -23,3 +23,6 @@ This class represents a Graphical User Interface - GUI of the game.
        2. At the start of the game all robots destinations are set to -1.
      - Only neighbors nodes, source node and destination share an edge, are valid for robot movement.
      - New destination is set by the chooseNextEdge function from the game server. 
+- private void showStageBestResults(int stage) - Using SQL query shows current stage best users score.
+- private void showUserResults(int id) -  Using SQL query shows for each stage the best score of the user.
+- private void showGameResults() -  Using SQL query shows all users scores for all stages.
